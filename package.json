@@ -34,7 +34,7 @@
 		"vscode-nls": "2.0.2",
 		"request-light": "0.2.1",
 		"glob": "7.1.2",
-		"minimatch": "3.0.4"
+		"minimatch": "10.2.1"
 	},
 	"repository": {
 		"type": "git",
